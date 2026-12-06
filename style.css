@@ -1,0 +1,514 @@
+/* economica-regular - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Economica';
+    font-style: normal;
+    font-weight: 400;
+    src: url(./assets/fonts/economica-v17-latin-regular.woff2) format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* economica-700 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Economica';
+    font-style: normal;
+    font-weight: 700;
+    src: url(./assets/fonts/economica-v17-latin-700.woff2) format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* raleway-regular - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Raleway';
+    font-style: normal;
+    font-weight: 400;
+    src: url(./assets/fonts/raleway-v37-latin-regular.woff2) format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* raleway-700 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Raleway';
+    font-style: normal;
+    font-weight: 700;
+    src: url(./assets/fonts/raleway-v37-latin-700.woff2) format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+* {
+    margin: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    font-family: 'raleway';
+}
+
+h1 {
+    font-size: 96px;
+    color: white;
+}
+
+h2 {
+    font-size: 80px;
+    color: rgba(159, 9, 8, 1);
+    text-align: center;
+}
+
+h3 {
+    font-size: 56px;
+    font-family: 'economica';
+    text-align: center;
+}
+
+h4 {
+    font-size: 56px;
+    font-family: 'economica';
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 0px max(calc(50% - 720px), 160px);
+
+    background-image: url(./assets/imgs/header-background.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100dvh;
+
+}
+
+.header-line {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 150px;
+}
+
+.header-line>p {
+    font-size: 26px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 24px 0px;
+    
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    font-size: 24px;
+    max-width: 1440px;
+}
+
+.nav-bar>a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+}
+
+.nav-bar>a:hover {
+    background-color: rgb(72, 70, 70);
+}
+
+.tele {
+    display: flex;
+    background-color: rgba(159, 9, 8, 1);
+    border: 1px solid white;
+    border-radius: 8px;
+    gap: 8px;
+    padding: 10px 16px;
+}
+
+.tele:hover {
+    background-color: rgb(72, 70, 70);
+}
+
+.tele>a {
+    text-decoration: none;
+    color: white;
+}
+
+.main-content-one {
+    display: flex;
+    flex-direction: column;
+    padding: 120px max(calc(50% - 720px), 160px);
+}
+
+.how-to-order {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 64px;
+}
+
+.how-to-order-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+
+}
+
+.main-content-two {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 120px max(calc(50% - 720px), 160px);
+
+    background-image: url(./assets/imgs/main-background.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.our-menu {
+    padding-top: 64px;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-card-left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-card-right {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    padding: 56px;
+}
+
+.menu-table-left {
+    display: flex;
+    flex-direction: column;
+    padding-left: 80px;
+}
+
+.menu-table-right {
+    display: flex;
+    flex-direction: column;
+    padding-right: 80px;
+}
+
+table {
+    padding-top: 8px;
+}
+
+td {
+    padding-top: 8px;
+    color: rgba(103, 94, 84, 1);
+    font-size: 32px;
+    width: 1008px;
+    font-weight: bold;
+}
+
+footer {
+    padding-top: 120px;
+}
+
+.maps {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.adresse {
+    display: flex;
+    padding-bottom: 64px;
+    padding-top: 10px;
+    gap: 8px;
+    font-size: 20px;
+}
+
+.maps>img {
+    width: 100%;
+}
+
+.footer-bar {
+    background-color: rgba(10, 20, 30, 1);
+    padding: 50px max(calc(50% - 720px), 160px);
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.footer-bar-logo {
+    display: flex;
+    color: white;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    gap: 18px;
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.footer-bar-logo>p {
+    text-align: center;
+}
+
+.social {
+    display: flex;
+    gap: 16px;
+}
+
+/* mobile */
+@media screen and (min-width: 320px) and (max-width: 767px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 36px;
+    }
+
+    h3 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    h4 {
+        font-size: 24px;
+        text-align: left;
+    }
+
+    td {
+        font-size: 20px;
+        padding: 0;
+        text-align: start;
+        width: 107px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    nav {
+        padding-top: 12px;
+    }
+
+    .nav-bar>a {
+        display: none;
+    }
+
+    nav>img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .tele {
+        font-size: 16px;
+        padding: 8px 8px;
+    }
+
+    header {
+        padding: 0 30px 20px 30px;
+    }
+
+    .header-line>p {
+        font-size: 16px;
+    }
+
+    .main-content-one {
+        padding: 100px 30px;
+        flex-direction: column;
+    }
+
+    .how-to-order {
+        flex-direction: column;
+        gap: 27px;
+    }
+
+    .main-content-two {
+        padding: 100px 30px;
+    }
+
+    .our-menu {
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+    }
+
+    .menu-card-left {
+        flex-direction: column;
+        gap: 24px;
+        text-align: center;
+    }
+
+    .menu-table-left {
+        padding: 0;
+    }
+
+    .menu-card-right {
+        padding: 0;
+        flex-direction: column;
+        gap: 24px;
+        align-items: center;
+    }
+
+    .menu-table-right {
+        padding: 0;
+    }
+
+    .menu-card-left>img {
+        width: 244px;
+    }
+
+    .menu-card-right>img {
+        width: 244px;
+    }
+
+    footer {
+        padding-top: 100px;
+    }
+
+    .adresse {
+        padding: 8px 30px 40px;
+
+    }
+
+    .adresse>p {
+        font-size: 14px;
+    }
+
+    .adresse>img {
+        width: 10px;
+        height: 15px;
+    }
+
+    .footer-bar {
+        padding: 50px 30px;
+    }
+
+    .footer-bar-logo>img {
+        width: 40px;
+    }
+
+    .footer-bar-logo>p {
+        display: none;
+    }
+
+    .maps>img {
+        height: 438px;
+        object-fit: cover;
+    }
+}
+
+/* Zwischengröße */
+@media screen and (min-width: 992px) and (max-width: 1196px) {
+    header {
+        padding: 0px 80px;
+    }
+
+    .main-content-two {
+        padding: 120px 80px;
+    }
+
+    h3 {
+        font-size: 48px;
+    }
+
+    h4 {
+        font-size: 48px;
+    }
+}
+@media screen and (max-width: 1440px) {
+
+}
+
+
+/* tablet */
+@media screen and (min-width: 768px) and (max-width: 991px) {
+    h1 {
+        font-size: 72px;
+    }
+
+    h2 {
+        font-size: 64px;
+    }
+
+    h3 {
+        font-size: 32px;
+    }
+
+    h4 {
+        font-size: 32px;
+    }
+
+    td {
+        font-size: 24px;
+        padding: 0;
+    }
+
+    p {
+        font-size: 20px;
+    }
+
+    nav {
+        padding-top: 20px;
+    }
+
+    .nav-bar>a {
+        display: none;
+    }
+
+    .tele {
+        font-size: 20px;
+    }
+
+    header {
+        padding: 0px 40px 20px 40px;
+    }
+
+    .main-content-one {
+        padding: 100px 40px;
+    }
+
+    .how-to-order {
+        padding-top: 40px;
+    }
+
+    .main-content-two {
+        padding: 100px 40px;
+    }
+
+    .menu-card-right {
+        padding: 0;
+    }
+
+    .menu-card-left>img {
+        width: 333px;
+    }
+
+    .menu-card-right>img {
+        width: 333px;
+    }
+
+    .footer-bar {
+        padding: 50px 40px;
+    }
+
+    .maps>img {
+        height: 559px;
+        object-fit: cover;
+    }
+}
